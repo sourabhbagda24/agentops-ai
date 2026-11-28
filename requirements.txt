@@ -1,0 +1,25 @@
+# Runtime dependencies (pinned to the versions the test-suite was run with)
+fastapi==0.162.0
+uvicorn[standard]==0.54.0
+SQLAlchemy==2.1.8
+alembic==1.20.1
+pydantic==2.13.5
+pydantic-settings==2.16.2
+PyJWT==2.15.0
+email-validator==2.3.0
+python-multipart==0.0.32
+psycopg[binary]==3.3.7
+httpx==0.28.1
+cryptography==50.0.1
+langgraph==1.2.19
+langchain-core==1.7.4
+celery==5.6.3
+redis==8.1.0
+croniter==6.2.4
+prometheus-client==0.26.0
+numpy==2.4.6
+pypdf==6.17.0
+openpyxl==3.1.5
+opentelemetry-api==1.45.2
+opentelemetry-sdk==1.45.2
+opentelemetry-exporter-otlp-proto-http==1.45.2

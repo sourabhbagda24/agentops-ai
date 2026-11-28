@@ -1,0 +1,9 @@
+# Lightweight local stack (Postgres + Redis only). Run the API from VS Code / terminal against these.
+services:
+  db:
+    image: postgres:16-alpine
+    environment: {POSTGRES_DB: agentops, POSTGRES_USER: agentops, POSTGRES_PASSWORD: agentops}
+    ports: ["5432:5432"]
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]

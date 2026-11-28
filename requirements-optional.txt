@@ -1,0 +1,6 @@
+# Optional integrations. None are required to run the platform.
+pillow==12.3.0          # image ingestion
+pytesseract==0.3.13     # OCR (also needs the tesseract binary; set ENABLE_OCR=true)
+neo4j                   # graph sync (set NEO4J_URI/USER/PASSWORD)
+ragas                   # RAGAS metrics adapter (needs a configured LLM + embeddings)
+datasets

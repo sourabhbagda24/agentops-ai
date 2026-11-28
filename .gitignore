@@ -1,0 +1,20 @@
+.env
+.env.*
+!.env.example
+agentops.db
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+*.pyc
+*.log
+.DS_Store
+
+# load test secrets and outputs
+loadtest/keys.json
+loadtest/out/
+loadtest/out_before/
